@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "catalogVersion": "v2-27354e88d08d21ba",
-  "generatedAt": "2026-12-20T09:16:09.453Z",
-  "sourceRows": 36347,
-  "uniqueProblems": 3396,
-  "companies": 423,
-  "checksum": "27354e88d08d21ba2489aaa54f1c9782e8bd26499aecaec5c4b992c31a589b5d",
-  "mergedDuplicates": 32951
+  "catalogVersion": "v2-04bfba10b04eea63",
+  "generatedAt": "2026-12-21T10:26:54.798Z",
+  "sourceRows": 34192,
+  "uniqueProblems": 3393,
+  "companies": 424,
+  "checksum": "04bfba10b04eea63dcd04389b4a081d4506bfabc42da0fc34a3a7942daed923d",
+  "mergedDuplicates": 30799
 }
